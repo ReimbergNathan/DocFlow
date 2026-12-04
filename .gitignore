@@ -1,0 +1,31 @@
+# Ambiente virtual
+.venv/
+venv/
+
+# Configurações locais
+.env
+.env.*
+!.env.example
+
+# Credenciais
+app/Credenciais/
+credentials*.json
+token*.json
+client_secret*.json
+
+# Documentos dos alunos
+Gerais/
+Revisar/
+*.pdf
+relatorio.txt
+
+# Arquivos temporários Python
+__pycache__/
+*.py[cod]
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+
+# Configurações locais do VS Code
+.vscode/
